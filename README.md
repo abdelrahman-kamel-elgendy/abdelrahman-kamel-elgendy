@@ -9,9 +9,10 @@
 
 
 <!-- ── THEME: REST API response ─────────────────────────── -->
-## `GET /api/whoiam HTTP/1.1`
+## `GET /api/whoiam`
 
 ```http
+GET /api/whoiam HTTP/1.1
 Host: abdelrahman-kamel-elgendy.dev
 Accept: application/json
 
