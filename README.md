@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,45:302b63,100:24243e&height=220&section=header&text=Abdelrahman%20Kamel%20Elgendy&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20Developer&descAlignY=64&descSize=26&descColor=A78BFA&stroke=7C3AED&strokeWidth=1&animation=twinkling" alt="Abdelrahman Kamel Elgendy - Full Stack Developer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,45:302b63,100:24243e&height=220&section=header&text=Abdelrahman%20Kamel%20Elgendy&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=Full%20Stack%20Developer&descAlignY=64&descSize=26&descColor=A78BFA&stroke=7C3AED&strokeWidth=1&animation=twinkling" alt="Abdelrahman Kamel Elgendy - Full Stack Developer"/>
 
   <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Medium%20Skin%20Tone.png" alt="Man Technologist Medium Skin Tone" width="250" height="250" />
 
@@ -9,10 +9,9 @@
 
 
 <!-- ── THEME: REST API response ─────────────────────────── -->
-## `GET /api/whoiam`
+## `GET /api/whoiam HTTP/1.1`
 
 ```http
-GET /api/whoiam HTTP/1.1
 Host: abdelrahman-kamel-elgendy.dev
 Accept: application/json
 
